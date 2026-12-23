@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1220"><meta name="description" content="PocketPicks — useful budget-friendly product shortlists for India.">
+<title>PocketPicks | Smart finds, less scrolling</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg">
+<style>
+:root{--bg:#0b1220;--panel:#121e31;--panel2:#182841;--line:#293a55;--text:#f4f7fb;--muted:#9eabc0;--lime:#c5f477;--ink:#15210b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#1d3451 0,transparent 36%),var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit}.shell{max-width:1120px;margin:auto;padding:20px 22px}
+header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:8px 0 26px}.logo{font-weight:900;letter-spacing:-.8px;font-size:1.3rem}.logo span{color:var(--lime)}.toplink{font-size:.85rem;color:var(--muted);text-decoration:none}
+.hero{padding:35px 0 28px;max-width:720px}.eyebrow{font-size:.75rem;letter-spacing:1.8px;color:var(--lime);font-weight:850;text-transform:uppercase}
+h1{font-size:clamp(2.6rem,7vw,5rem);letter-spacing:-.065em;line-height:.98;margin:14px 0 16px}h1 em{font-style:normal;color:var(--lime)}
+.hero p{color:var(--muted);max-width:570px;margin:0 0 22px}
+.searchbar{display:flex;gap:9px;max-width:650px}.searchbar input{flex:1;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:14px 15px;color:var(--text);font:inherit;outline:none}.searchbar input:focus{border-color:var(--lime)}
+.btn{border:0;border-radius:12px;padding:0 18px;background:var(--lime);color:var(--ink);font-weight:850;cursor:pointer}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.stat{border:1px solid var(--line);background:#101b2c;border-radius:99px;padding:6px 11px;color:var(--muted);font-size:.77rem}
+.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:10px;margin:30px 0 14px}.sectionhead h2{font-size:1.3rem;margin:0}.sectionhead small{color:var(--muted)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.filter{border:1px solid var(--line);border-radius:99px;background:var(--panel);color:var(--muted);padding:8px 14px;cursor:pointer}.filter.active{background:#263a24;border-color:#536d3d;color:var(--lime)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.card{border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#172840,#111b2b);padding:17px;display:flex;flex-direction:column;min-height:250px}
+.cardtop{display:flex;justify-content:space-between;align-items:center}.emoji{display:grid;place-items:center;width:50px;height:50px;border-radius:14px;background:#263852;font-size:1.8rem}.label{font-size:.68rem;letter-spacing:1px;text-transform:uppercase;color:var(--lime);font-weight:850}
+.card h3{font-size:1.05rem;margin:15px 0 5px}.card p{font-size:.86rem;color:var(--muted);margin:0 0 18px}.cardfoot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px}.price{font-weight:850;font-size:.9rem}.visit{border-radius:10px;background:var(--lime);color:var(--ink);padding:9px 12px;text-decoration:none;font-size:.8rem;font-weight:850}.visit.disabled{background:#2a3850;color:#91a0b6;pointer-events:none}
+.empty{padding:22px;color:var(--muted);border:1px dashed var(--line);border-radius:14px}
+.info{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:12px}.infocard{padding:17px;border:1px solid var(--line);border-radius:16px;background:#101b2c}.infocard h3{margin:0 0 6px;font-size:1rem}.infocard p{margin:0;color:var(--muted);font-size:.84rem}
+.disclosure{margin:18px 0;padding:15px 16px;border:1px solid #465b38;border-radius:14px;background:#17251b;color:#c7d5bd;font-size:.8rem}
+footer{border-top:1px solid var(--line);margin-top:32px;padding:20px 0 8px;color:var(--muted);font-size:.78rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}footer a{color:var(--muted)}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.shell{padding:15px}.grid{grid-template-columns:1fr}.card{min-height:220px}.info{grid-template-columns:1fr}.searchbar .btn{padding:0 13px}.hero{padding-top:22px}}
+</style>
+</head>
+<body><div class="shell">
+<header><a class="logo" href="./" style="text-decoration:none">Pocket<span>Picks</span> ✦</a><a class="toplink" href="about.html">About this project ↗</a></header>
+<main>
+<section class="hero"><div class="eyebrow">Curated for everyday India</div><h1>Smart finds.<br><em>Less scrolling.</em></h1><p>Shortlists for tech, creators and study essentials. Compare the details, check the retailer, and choose what genuinely fits your needs.</p>
+<div class="searchbar"><input id="search" type="search" placeholder="Search products or categories…" aria-label="Search picks"><button class="btn" id="searchBtn">Search</button></div>
+<div class="stats"><span class="stat">✓ Simple shortlists</span><span class="stat">₹ Budget-conscious</span><span class="stat">↗ Retailer checkout</span></div></section>
+<div class="sectionhead"><h2>Explore the shortlist</h2><small id="count" aria-live="polite"></small></div>
+<nav class="filters" aria-label="Filter picks"><button class="filter active" data-cat="All">All picks</button><button class="filter" data-cat="Tech">Tech</button><button class="filter" data-cat="Creator">Creator</button><button class="filter" data-cat="Study">Study</button></nav>
+<section class="grid" id="products"></section>
+<section class="info"><article class="infocard"><h3>How we choose</h3><p>We aim to explain what to check before buying: compatibility, warranty, useful features and recent customer feedback. Always verify the current listing.</p></article><article class="infocard"><h3>Built to be useful</h3><p>PocketPicks is an independent project. We don't guarantee the lowest price, product quality or stock; retailers control their listings.</p></article></section>
+<div class="disclosure"><strong>Affiliate disclosure:</strong> PocketPicks may earn a commission from eligible purchases made through approved affiliate links, at no additional cost to you. Some links are demo links for now and do not earn commission. Prices and availability can change.</div>
+</main>
+<footer><span>© <span id="year"></span> PocketPicks</span><span><a href="about.html">About</a> · <a href="privacy.html">Privacy</a> · <a href="contact.html">Contact</a></span></footer>
+</div>
+<script src="products.js"></script><script>
+const root=document.getElementById('products'),search=document.getElementById('search');let category='All';
+function render(){const term=search.value.trim().toLowerCase();const rows=PRODUCTS.filter(p=>(category==='All'||p.category===category)&&`${p.name} ${p.description} ${p.category}`.toLowerCase().includes(term));document.getElementById('count').textContent=`${rows.length} ${rows.length===1?'pick':'picks'}`;root.innerHTML=rows.length?rows.map(p=>`<article class="card"><div class="cardtop"><div class="emoji">${p.emoji}</div><span class="label">${p.category}</span></div><h3>${p.name}</h3><p>${p.description}</p><div class="cardfoot"><span class="price">${p.price}</span><a class="visit ${p.url?'':'disabled'}" href="${p.url||'#'}" ${p.url?'target="_blank" rel="noopener noreferrer sponsored"':'aria-disabled="true"'}>${p.url?'View listing ↗':'Link coming soon'}</a></div></article>`).join(''):'<div class="empty">No picks match that search. Try a different word or category.</div>';}
+document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');category=b.dataset.cat;render()}));search.addEventListener('input',render);document.getElementById('searchBtn').addEventListener('click',render);document.getElementById('year').textContent=new Date().getFullYear();
+if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));render();
+</script></body></html>
